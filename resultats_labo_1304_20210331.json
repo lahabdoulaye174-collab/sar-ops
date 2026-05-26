@@ -1,0 +1,415 @@
+﻿{
+    "date":  "20210331",
+    "lots":  {
+                 "PRUEFLOS":  "890000000989",
+                 "MATNR":  "000000000000001304",
+                 "WERK":  "RAFF",
+                 "ENSTEHDAT":  "20210331",
+                 "INSMK":  "",
+                 "BEARBSTATU":  ""
+             },
+    "article":  "1304",
+    "total":  100,
+    "resultats":  [
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "9.700000000E+01",
+                          "PROBENR":  "000169",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "9.600000000E+01",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "1.000000000E+02",
+                          "PROBENR":  "000171",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "9.800000000E+01",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "9.900000000E+01",
+                          "PROBENR":  "000173",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "9.800000000E+01",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "9.000000000E+00",
+                          "PROBENR":  "000169",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "8.000000000E+00",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "1.000000000E+01",
+                          "PROBENR":  "000171",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "9.000000000E+00",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "1.000000000E+01",
+                          "PROBENR":  "000173",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "8.000000000E+00",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0090",
+                          "MESSWERT":  "2.510000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0090",
+                          "MESSWERT":  "2.510000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0090",
+                          "MESSWERT":  "2.480000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0100",
+                          "MESSWERT":  "2.600000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0100",
+                          "MESSWERT":  "2.690000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0100",
+                          "MESSWERT":  "2.690000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0110",
+                          "MESSWERT":  "2.830000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0110",
+                          "MESSWERT":  "2.830000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0110",
+                          "MESSWERT":  "2.830000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0120",
+                          "MESSWERT":  "2.950000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0120",
+                          "MESSWERT":  "2.950000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0120",
+                          "MESSWERT":  "2.960000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0130",
+                          "MESSWERT":  "3.070000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0130",
+                          "MESSWERT":  "3.070000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0130",
+                          "MESSWERT":  "3.080000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0140",
+                          "MESSWERT":  "3.190000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0140",
+                          "MESSWERT":  "3.190000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0140",
+                          "MESSWERT":  "3.200000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0150",
+                          "MESSWERT":  "3.330000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0150",
+                          "MESSWERT":  "3.340000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0150",
+                          "MESSWERT":  "3.340000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0160",
+                          "MESSWERT":  "3.510000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0160",
+                          "MESSWERT":  "3.510000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0160",
+                          "MESSWERT":  "3.510000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0170",
+                          "MESSWERT":  "3.750000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0170",
+                          "MESSWERT":  "3.740000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0170",
+                          "MESSWERT":  "3.750000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0180",
+                          "MESSWERT":  "3.950000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0180",
+                          "MESSWERT":  "3.920000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0180",
+                          "MESSWERT":  "3.930000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0190",
+                          "MESSWERT":  "3.980000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0190",
+                          "MESSWERT":  "3.940000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0190",
+                          "MESSWERT":  "3.940000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "8.744000000E+02",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "8.746000000E+02",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "8.746000000E+02",
+                          "PROBENR":  "000174",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "1.700000000E+00",
+                          "PROBENR":  "000170",
+                          "ERSTELLDAT":  "20210331"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000913",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0040",
+                          "MESSWERT":  "4.680000000E+01",
+                          "PROBENR":  "000172",
+                          "ERSTELLDAT":  "20210331"
+                      }
+                  ]
+}

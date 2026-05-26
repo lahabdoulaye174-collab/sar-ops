@@ -1,0 +1,491 @@
+﻿{
+    "date":  "20210331",
+    "lots":  [
+                 {
+                     "PRUEFLOS":  "890000000987",
+                     "MATNR":  "000000000000001200",
+                     "WERK":  "RAFF",
+                     "ENSTEHDAT":  "20210331",
+                     "INSMK":  "",
+                     "BEARBSTATU":  ""
+                 },
+                 {
+                     "PRUEFLOS":  "890000001010",
+                     "MATNR":  "000000000000001200",
+                     "WERK":  "RAFF",
+                     "ENSTEHDAT":  "20210331",
+                     "INSMK":  "",
+                     "BEARBSTATU":  ""
+                 },
+                 {
+                     "PRUEFLOS":  "890000001014",
+                     "MATNR":  "000000000000001200",
+                     "WERK":  "RAFF",
+                     "ENSTEHDAT":  "20210331",
+                     "INSMK":  "",
+                     "BEARBSTATU":  ""
+                 },
+                 {
+                     "PRUEFLOS":  "890000001015",
+                     "MATNR":  "000000000000001200",
+                     "WERK":  "RAFF",
+                     "ENSTEHDAT":  "20210331",
+                     "INSMK":  "",
+                     "BEARBSTATU":  ""
+                 }
+             ],
+    "article":  "1200",
+    "total":  264,
+    "resultats":  [
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "7.027000000E+02",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "7.040000000E+02",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "7.043000000E+02",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "7.016000000E+02",
+                          "PROBENR":  "000039",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210414"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0010",
+                          "MESSWERT":  "7.000000000E+02",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.810000000E+02",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.620000000E+02",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.700000000E+02",
+                          "PROBENR":  "000019",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.710000000E+02",
+                          "PROBENR":  "000025",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210409"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.940000000E+02",
+                          "PROBENR":  "000035",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210412"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.050000000E+02",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.550000000E+02",
+                          "PROBENR":  "000039",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210414"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.990000000E+02",
+                          "PROBENR":  "000040",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210414"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.490000000E+02",
+                          "PROBENR":  "000041",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210414"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "5.860000000E+02",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "6.000000000E+02",
+                          "PROBENR":  "000048",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0020",
+                          "MESSWERT":  "6.350000000E+02",
+                          "PROBENR":  "000051",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210421"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0040",
+                          "MESSWERT":  "5.000000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0040",
+                          "MESSWERT":  "5.000000000E+01",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0040",
+                          "MESSWERT":  "5.400000000E+01",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0040",
+                          "MESSWERT":  "4.900000000E+01",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "3.900000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "3.100000000E+01",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "4.100000000E+01",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0030",
+                          "MESSWERT":  "3.600000000E+01",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "5.400000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "5.500000000E+01",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "5.700000000E+01",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0050",
+                          "MESSWERT":  "5.300000000E+01",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0130",
+                          "MESSWERT":  "9.600000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0130",
+                          "MESSWERT":  "9.700000000E+01",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0130",
+                          "MESSWERT":  "9.600000000E+01",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0130",
+                          "MESSWERT":  "9.300000000E+01",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0060",
+                          "MESSWERT":  "6.000000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0060",
+                          "MESSWERT":  "6.100000000E+01",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0060",
+                          "MESSWERT":  "6.200000000E+01",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0060",
+                          "MESSWERT":  "5.900000000E+01",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0080",
+                          "MESSWERT":  "6.800000000E+01",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0080",
+                          "MESSWERT":  "6.800000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0080",
+                          "MESSWERT":  "7.000000000E+01",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0080",
+                          "MESSWERT":  "6.600000000E+01",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0150",
+                          "MESSWERT":  "1.210000000E+02",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0150",
+                          "MESSWERT":  "1.260000000E+02",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0150",
+                          "MESSWERT":  "1.230000000E+02",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0150",
+                          "MESSWERT":  "1.190000000E+02",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0090",
+                          "MESSWERT":  "7.300000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0090",
+                          "MESSWERT":  "7.400000000E+01",
+                          "PROBENR":  "000018",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210407"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0090",
+                          "MESSWERT":  "7.200000000E+01",
+                          "PROBENR":  "000036",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210413"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0090",
+                          "MESSWERT":  "7.100000000E+01",
+                          "PROBENR":  "000046",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210420"
+                      },
+                      {
+                          "PRUEFLOS":  "890000000987",
+                          "VORGLFNR":  "00000001",
+                          "MERKNR":  "0110",
+                          "MESSWERT":  "8.300000000E+01",
+                          "PROBENR":  "000016",
+                          "PRUEFER":  "0770",
+                          "ERSTELLDAT":  "20210406"
+                      }
+                  ]
+}

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python /c/deploy/OpsDigital/diag_iis.py)",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}

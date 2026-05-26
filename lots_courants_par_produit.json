@@ -1,0 +1,134 @@
+﻿{
+    "goDeTete":  {
+                     "lot_courant":  "890000000892",
+                     "verif_total":  0,
+                     "verif_date":  "20210331",
+                     "verif_h23":  "",
+                     "label":  "GASOIL TETE",
+                     "nb_probenr":  3,
+                     "verif_h7":  "",
+                     "matnr":  "1306",
+                     "verif_h15":  ""
+                 },
+    "goLourd":  {
+                    "lot_courant":  "890000000729",
+                    "verif_total":  0,
+                    "verif_date":  "20210331",
+                    "verif_h23":  "",
+                    "label":  "GASOIL LOURD",
+                    "nb_probenr":  34,
+                    "verif_h7":  "",
+                    "matnr":  "1305",
+                    "verif_h15":  ""
+                },
+    "residuAtm":  {
+                      "lot_courant":  "890000000743",
+                      "verif_total":  0,
+                      "verif_date":  "20210331",
+                      "verif_h23":  "",
+                      "label":  "FUEL OIL 380 BTS",
+                      "nb_probenr":  27,
+                      "verif_h7":  "",
+                      "matnr":  "1401",
+                      "verif_h15":  ""
+                  },
+    "goTotal":  {
+                    "lot_courant":  "890000000913",
+                    "verif_total":  65,
+                    "verif_date":  "20210331",
+                    "verif_h23":  "174",
+                    "label":  "GASOIL TOTAL",
+                    "nb_probenr":  147,
+                    "verif_h7":  "170",
+                    "matnr":  "5016",
+                    "verif_h15":  "172"
+                },
+    "goAtm":  {
+                  "lot_courant":  "890000000919",
+                  "verif_total":  15,
+                  "verif_date":  "20210331",
+                  "verif_h23":  "",
+                  "label":  "GAS-OIL ATMOSPHERIQUE",
+                  "nb_probenr":  31,
+                  "verif_h7":  "",
+                  "matnr":  "5014",
+                  "verif_h15":  ""
+              },
+    "naphta":  {
+                   "lot_courant":  "890000000833",
+                   "verif_total":  0,
+                   "verif_date":  "20210331",
+                   "verif_h23":  "",
+                   "label":  "NAPHTA",
+                   "nb_probenr":  67,
+                   "verif_h7":  "",
+                   "matnr":  "1203",
+                   "verif_h15":  ""
+               },
+    "reformat":  {
+                     "lot_courant":  "890000000731",
+                     "verif_total":  0,
+                     "verif_date":  "20210331",
+                     "verif_h23":  "",
+                     "label":  "REFORMAT",
+                     "nb_probenr":  82,
+                     "verif_h7":  "",
+                     "matnr":  "1205",
+                     "verif_h15":  ""
+                 },
+    "residuSv":  {
+                     "lot_courant":  "890000000922",
+                     "verif_total":  4,
+                     "verif_date":  "20210331",
+                     "verif_h23":  "",
+                     "label":  "FUEL SOUS VIDE",
+                     "nb_probenr":  97,
+                     "verif_h7":  "",
+                     "matnr":  "5005",
+                     "verif_h15":  ""
+                 },
+    "kerosene":  {
+                     "lot_courant":  "890000001066",
+                     "verif_total":  0,
+                     "verif_date":  "20210331",
+                     "verif_h23":  "",
+                     "label":  "KEROSENE",
+                     "nb_probenr":  171,
+                     "verif_h7":  "",
+                     "matnr":  "1304",
+                     "verif_h15":  ""
+                 },
+    "essenceTotale":  {
+                          "lot_courant":  "890000000739",
+                          "verif_total":  0,
+                          "verif_date":  "20210331",
+                          "verif_h23":  "",
+                          "label":  "SUPERCARBURANT",
+                          "nb_probenr":  14,
+                          "verif_h7":  "",
+                          "matnr":  "1202",
+                          "verif_h15":  ""
+                      },
+    "essenceLeger":  {
+                         "lot_courant":  "890000000723",
+                         "verif_total":  0,
+                         "verif_date":  "20210331",
+                         "verif_h23":  "",
+                         "label":  "ESSENCE LEGERE",
+                         "nb_probenr":  98,
+                         "verif_h7":  "",
+                         "matnr":  "1200",
+                         "verif_h15":  ""
+                     },
+    "goSv":  {
+                 "lot_courant":  "890000000920",
+                 "verif_total":  null,
+                 "verif_date":  "20210331",
+                 "verif_h23":  "",
+                 "label":  "GASOIL SOUS VIDE",
+                 "nb_probenr":  31,
+                 "verif_h7":  "",
+                 "matnr":  "5015",
+                 "verif_h15":  ""
+             }
+}

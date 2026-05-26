@@ -1,0 +1,16 @@
+/* Admin Mouvement des bacs : produit et bac côte à côte */
+.product-bac-pair {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+}
+
+.product-bac-pair .form-row {
+    flex: 1 1 45%;
+    min-width: 200px;
+    max-width: 50%;
+}
+
+.product-bac-pair .form-row label {
+    display: block;
+}

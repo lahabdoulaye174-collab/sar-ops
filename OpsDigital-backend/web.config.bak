@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <system.webServer>
+    <handlers>
+      <add name="PythonHandler"
+           path="*"
+           verb="*"
+           modules="FastCgiModule"
+           scriptProcessor="C:\deploy\OpsDigital\OpsDigital-backend\venv\Scripts\python.exe|C:\deploy\OpsDigital\OpsDigital-backend\venv\Lib\site-packages\wfastcgi.py"
+           resourceType="Unspecified"
+           requireAccess="Script" />
+    </handlers>
+  </system.webServer>
+  <appSettings>
+    <add key="PYTHONPATH"             value="C:\deploy\OpsDigital\OpsDigital-backend" />
+    <add key="WSGI_HANDLER"           value="config.wsgi.application" />
+    <add key="DJANGO_SETTINGS_MODULE" value="config.settings" />
+  </appSettings>
+</configuration>
